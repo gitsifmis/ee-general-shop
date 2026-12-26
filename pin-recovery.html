@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b32"><title>E&E Shop PIN Recovery</title>
+<style>body{font:16px system-ui;background:#f3f6f4;color:#17231f;margin:0;padding:20px}.box{max-width:430px;margin:9vh auto;background:#fff;border:1px solid #dce5df;border-radius:14px;padding:22px}button{background:#123b32;color:#fff;border:0;border-radius:8px;padding:12px 15px;font-weight:650;width:100%;margin:8px 0}input{box-sizing:border-box;width:100%;padding:12px;border:1px solid #cbd7cf;border-radius:8px;font:inherit;margin:8px 0}.warn{background:#fff4d7;padding:12px;border-radius:8px;font-size:14px}</style></head>
+<body><main class="box"><h2>E & E GENERAL SHOP</h2><h3>PIN recovery</h3>
+<p>This tool resets only the app PIN. It does not delete products, customers, sales or expenses.</p>
+<div class="warn"><b>Important:</b> Use this on the same browser and website where your shop records are stored. Do not clear Chrome data or uninstall the app.</div>
+<label for="confirm">Type RESET to confirm</label><input id="confirm" autocomplete="off" placeholder="RESET">
+<button id="reset">Reset PIN only</button><p id="result" aria-live="polite"></p>
+<p><a href="./">Return to E & E GENERAL SHOP</a></p></main>
+<script>
+document.getElementById('reset').addEventListener('click',()=>{
+ const out=document.getElementById('result');
+ if(document.getElementById('confirm').value.trim()!=='RESET'){out.textContent='Type RESET exactly to continue.';return;}
+ try{
+   localStorage.removeItem('ee_shop_pin_v1');
+   out.textContent='PIN reset. Your shop data key was not changed. Return to the shop and create a new 4-digit PIN.';
+ }catch(e){out.textContent='Could not access this site storage. Open this page from the same GitHub Pages website.';}
+});
+</script></body></html>
