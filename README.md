@@ -24,7 +24,7 @@ A Supabase project must be created in an account controlled by the shop owner. T
 2. In the Supabase project, open **SQL Editor** → **New query**.
 3. Open `supabase-setup.sql` from this package, copy its full contents into the SQL Editor and run it. This creates the table and owner-only Row Level Security policies.
 4. In Supabase, open **Project Settings** → **API** (or **Data API / API Keys**, depending on the dashboard layout). Copy the **Project URL** and the public **publishable/anon key**.
-5. Deploy this app to the existing HTTPS GitHub Pages site.
+5. Deploy this app to the existing HTTPS GitHub Pages site. This clean-start build uses a new IndexedDB database name and does not import data from older local databases.
 6. Open the app → **Settings** → **Cloud database & synchronisation**. Paste the Project URL and public key, then tap **Save database settings**.
 7. Enter an email and a strong password, then tap **Create cloud account**. If Supabase requires email confirmation, confirm the email first and return to the app to sign in.
 8. Tap **Synchronise now**. Wait for the success status before relying on the cloud copy. Once signed in, changes synchronise automatically while online; the manual button is also available.
