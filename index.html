@@ -99,13 +99,13 @@ button:disabled{opacity:.58;cursor:not-allowed;filter:grayscale(.15)}
 </style>
 <style id="void-sale-style">.voided-sale{opacity:.78;background:#fff7f7;border-left:4px solid #b42335;padding-left:10px}.voided-sale strong{text-decoration:line-through;text-decoration-color:#b42335}.voided-sale .pill{ text-decoration:none}</style>
 <style id="shop-branding-style">
-/* E & E M-PESA Shop branded PIN start / login screen */
-#pinGate{background-color:#087d24;background-image:linear-gradient(180deg,rgba(0,70,18,.05),rgba(0,75,20,.16)),url('shop-brand.webp');background-repeat:no-repeat;background-position:center 3vh;background-size:min(100vw,680px) auto;align-items:flex-end;padding:20px 16px calc(20px + env(safe-area-inset-bottom));}
-#pinGate .pinbox{background:rgba(255,255,255,.96);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);border:2px solid rgba(255,255,255,.9);border-top:5px solid #078b25;box-shadow:0 16px 46px rgba(0,35,10,.32);margin:0 auto;width:min(100%,390px);}
+/* E & E M-PESA Shop branded PIN start / login screen — centered overlay */
+#pinGate{position:fixed;inset:0;min-height:100dvh;display:flex;align-items:center;justify-content:center;overflow-y:auto;background-color:#087d24;background-image:linear-gradient(180deg,rgba(0,55,12,.18),rgba(0,55,12,.28)),url('shop-brand.webp');background-repeat:no-repeat;background-position:center center;background-size:cover;padding:20px 16px calc(20px + env(safe-area-inset-bottom));}
+#pinGate .pinbox{position:relative;z-index:1;flex:0 1 390px;width:min(100%,390px);max-width:390px;margin:auto;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:2px solid rgba(255,255,255,.96);border-top:5px solid #078b25;border-radius:18px;box-shadow:0 16px 46px rgba(0,25,8,.38);}
 #pinGate h2{color:#075c20;text-align:center;}
 #pinGate .btn{background:linear-gradient(135deg,#078b25,#0ca943);}
-@media(min-width:700px){#pinGate{background-size:min(62vh,680px) auto;background-position:center 2vh;padding-bottom:3vh;}#pinGate .pinbox{margin-bottom:0;}}
-@media(max-height:700px){#pinGate{background-size:auto 58vh;background-position:center 1vh;}#pinGate .pinbox{padding:15px 20px;}#pinGate .pinbox .field{margin:7px 0;}#pinGate #pinHint{margin:5px 0;}}
+@media(min-width:700px){#pinGate{background-size:cover;background-position:center center;}#pinGate .pinbox{margin:auto;}}
+@media(max-height:700px){#pinGate{padding-top:12px;padding-bottom:12px;}#pinGate .pinbox{padding:15px 20px;}#pinGate .pinbox .field{margin:7px 0;}#pinGate #pinHint{margin:5px 0;}}
 </style>
 </head>
 <body>
