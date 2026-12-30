@@ -4,7 +4,7 @@
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f3f6fa",
-  "theme_color": "#17324d",
+  "theme_color": "#12304a",
   "description": "Offline shop management for E & E GENERAL SHOP",
   "icons": [
     {
