@@ -1,10 +1,10 @@
 {
-  "name": "E & E GENERAL SHOP",
-  "short_name": "E & E SHOP",
+  "name": "E & E M-PESA SHOP",
+  "short_name": "E & E M-PESA",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f3f6fa",
-  "theme_color": "#12304a",
+  "background_color": "#078b25",
+  "theme_color": "#078b25",
   "description": "Offline shop management for E & E GENERAL SHOP",
   "icons": [
     {
